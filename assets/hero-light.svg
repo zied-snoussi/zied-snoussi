@@ -5,7 +5,7 @@
 <rect x="56" y="88" width="6" height="190" rx="3" fill="#3c5adc"/>
 <text x="88" y="142" font-size="66" font-weight="700" letter-spacing="-1.5" fill="#111827">Zied Snoussi</text>
 <text x="90" y="192" font-size="30" font-weight="600" fill="#3c5adc">Full-Stack AI Engineer</text>
-<text x="90" y="234" font-size="21" fill="#4b5872">I ship LLM features to production: RAG, agents and evals.</text>
+<text x="90" y="234" font-size="21" fill="#4b5872">I build SaaS products and the AI inside them: RAG, agents and evals.</text>
 <text x="90" y="270" font-size="18" fill="#4b5872">Tunis, Tunisia</text>
 <path d="M840 84L962 150" stroke="#c3cdea" stroke-width="1.5" fill="none"/><circle class="p" r="3.5" fill="#3c5adc"><animateMotion dur="3s" begin="-0.00s" repeatCount="indefinite" path="M840 84L962 150"/></circle>
 <path d="M962 150L1096 84" stroke="#c3cdea" stroke-width="1.5" fill="none"/><circle class="p" r="3.5" fill="#3c5adc"><animateMotion dur="4s" begin="-0.45s" repeatCount="indefinite" path="M962 150L1096 84"/></circle>
