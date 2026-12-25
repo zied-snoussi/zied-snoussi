@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 366" role="img" aria-label="Zied Snoussi, Full-Stack AI Engineer in Tunis, Tunisia">
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}@media (prefers-reduced-motion:reduce){.p{display:none}}</style>
+<defs><pattern id="g" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#1b2230"/></pattern></defs>
+<rect width="1200" height="366" rx="16" fill="#0d1117"/><rect width="1200" height="366" rx="16" fill="url(#g)"/>
+<rect x="56" y="88" width="6" height="190" rx="3" fill="#7d95ff"/>
+<text x="88" y="142" font-size="66" font-weight="700" letter-spacing="-1.5" fill="#f0f3f8">Zied Snoussi</text>
+<text x="90" y="192" font-size="30" font-weight="600" fill="#7d95ff">Full-Stack AI Engineer</text>
+<text x="90" y="234" font-size="21" fill="#9aa7bb">I ship LLM features to production: RAG, agents and evals.</text>
+<text x="90" y="270" font-size="18" fill="#9aa7bb">Tunis, Tunisia</text>
+<path d="M840 84L962 150" stroke="#33415f" stroke-width="1.5" fill="none"/><circle class="p" r="3.5" fill="#7d95ff"><animateMotion dur="3s" begin="-0.00s" repeatCount="indefinite" path="M840 84L962 150"/></circle>
+<path d="M962 150L1096 84" stroke="#33415f" stroke-width="1.5" fill="none"/><circle class="p" r="3.5" fill="#7d95ff"><animateMotion dur="4s" begin="-0.45s" repeatCount="indefinite" path="M962 150L1096 84"/></circle>
+<path d="M962 150L1096 216" stroke="#33415f" stroke-width="1.5" fill="none"/><circle class="p" r="3.5" fill="#7d95ff"><animateMotion dur="5s" begin="-0.90s" repeatCount="indefinite" path="M962 150L1096 216"/></circle>
+<path d="M1096 84L1096 216" stroke="#33415f" stroke-width="1.5" fill="none"/><circle class="p" r="3.5" fill="#7d95ff"><animateMotion dur="3s" begin="-1.35s" repeatCount="indefinite" path="M1096 84L1096 216"/></circle>
+<path d="M1096 216L962 282" stroke="#33415f" stroke-width="1.5" fill="none"/><circle class="p" r="3.5" fill="#7d95ff"><animateMotion dur="4s" begin="-1.80s" repeatCount="indefinite" path="M1096 216L962 282"/></circle>
+<path d="M962 282L840 216" stroke="#33415f" stroke-width="1.5" fill="none"/><circle class="p" r="3.5" fill="#7d95ff"><animateMotion dur="5s" begin="-2.25s" repeatCount="indefinite" path="M962 282L840 216"/></circle>
+<path d="M840 216L840 84" stroke="#33415f" stroke-width="1.5" fill="none"/><circle class="p" r="3.5" fill="#7d95ff"><animateMotion dur="3s" begin="-2.70s" repeatCount="indefinite" path="M840 216L840 84"/></circle>
+<path d="M962 150L962 282" stroke="#33415f" stroke-width="1.5" fill="none"/><circle class="p" r="3.5" fill="#7d95ff"><animateMotion dur="4s" begin="-3.15s" repeatCount="indefinite" path="M962 150L962 282"/></circle>
+<rect x="798" y="66" width="84" height="36" rx="8" fill="#141b27" stroke="#33415f" stroke-width="1.5"/><text x="840" y="89" text-anchor="middle" font-size="15" font-weight="600" fill="#f0f3f8">Client</text>
+<rect x="920" y="132" width="84" height="36" rx="8" fill="#141b27" stroke="#33415f" stroke-width="1.5"/><text x="962" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#f0f3f8">API</text>
+<rect x="1054" y="66" width="84" height="36" rx="8" fill="#141b27" stroke="#33415f" stroke-width="1.5"/><text x="1096" y="89" text-anchor="middle" font-size="15" font-weight="600" fill="#f0f3f8">Agent</text>
+<rect x="1054" y="198" width="84" height="36" rx="8" fill="#141b27" stroke="#33415f" stroke-width="1.5"/><text x="1096" y="221" text-anchor="middle" font-size="15" font-weight="600" fill="#f0f3f8">RAG</text>
+<rect x="920" y="264" width="84" height="36" rx="8" fill="#141b27" stroke="#33415f" stroke-width="1.5"/><text x="962" y="287" text-anchor="middle" font-size="15" font-weight="600" fill="#f0f3f8">Evals</text>
+<rect x="798" y="198" width="84" height="36" rx="8" fill="#141b27" stroke="#33415f" stroke-width="1.5"/><text x="840" y="221" text-anchor="middle" font-size="15" font-weight="600" fill="#f0f3f8">Ship</text>
+</svg>
