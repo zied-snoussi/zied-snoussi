@@ -4,6 +4,7 @@
 
 <a href="https://zied-snoussi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-zied--snoussi.vercel.app-3C5ADC?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/zied-snoussi/"><img src="https://img.shields.io/badge/LinkedIn-zied--snoussi-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://orcid.org/0009-0003-3944-5058"><img src="https://img.shields.io/badge/ORCID-0009--0003--3944--5058-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"/></a>
 <a href="mailto:ziedsnoussi.tn@gmail.com"><img src="https://img.shields.io/badge/Email-ziedsnoussi.tn%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://twitter.com/ziedalsnoussi"><img src="https://img.shields.io/badge/X-@ziedalsnoussi-000000?style=flat&logo=x&logoColor=white" alt="X"/></a>
 <a href="https://medium.com/@ziedsnoussi.tn"><img src="https://img.shields.io/badge/Medium-@ziedsnoussi.tn-12100E?style=flat&logo=medium&logoColor=white" alt="Medium"/></a>
