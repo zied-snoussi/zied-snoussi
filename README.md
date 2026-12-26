@@ -7,7 +7,8 @@
 <a href="https://orcid.org/0009-0003-3944-5058"><img src="https://img.shields.io/badge/ORCID-0009--0003--3944--5058-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"/></a>
 <a href="mailto:ziedsnoussi.tn@gmail.com"><img src="https://img.shields.io/badge/Email-ziedsnoussi.tn%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://twitter.com/ziedalsnoussi"><img src="https://img.shields.io/badge/X-@ziedalsnoussi-000000?style=flat&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://medium.com/@ziedsnoussi.tn"><img src="https://img.shields.io/badge/Medium-@ziedsnoussi.tn-12100E?style=flat&logo=medium&logoColor=white" alt="Medium"/></a>
+<a href="https://dev.to/zied_snoussi"><img src="https://img.shields.io/badge/DEV-zied__snoussi-0A0A0A?style=flat&logo=devdotto&logoColor=white" alt="DEV"/></a>
+<a href="https://medium.com/@ziedalsnoussi"><img src="https://img.shields.io/badge/Medium-@ziedalsnoussi-12100E?style=flat&logo=medium&logoColor=white" alt="Medium"/></a>
 <a href="https://www.map.org.uk"><img src="https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B8_Support-Palestine-149954?style=flat" alt="Support Palestine"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=zied-snoussi&label=Profile%20views&color=3C5ADC&style=flat" alt="Profile views"/>
@@ -95,6 +96,14 @@ Full-stack engineer building production SaaS since 2023, now focused on **reliab
 </table>
 
 **Also:** [ReUsedTN](https://re-used-tn.vercel.app), the second-hand tech store I run · [Smart Resale AI](https://smart-resale-ml.vercel.app), five ML models behind FastAPI ([code](https://github.com/zied-snoussi/smart-resale-ml-models)) · [DevPulse](https://github.com/zied-snoussi/DevPulse), a Windows dev companion · [everything else on my portfolio](https://zied-snoussi.vercel.app)
+
+## ✍️ Articles
+
+- **[From 57% to 89% with the same 7B model: what my evals caught](https://dev.to/zied_snoussi/from-57-to-89-with-the-same-7b-model-what-my-evals-caught-1365)**<br/>My HR assistant invented an answer. 28 test questions showed me why, and how to fix it without changing the model.
+- **[Can your RAG leak a private document? How I test permissions, not only answers](https://dev.to/zied_snoussi/can-your-rag-leak-a-private-document-how-i-test-permissions-not-only-answers-2n1a)**<br/>How Prompy lets the database decide who sees what, and how we test it.
+- **["395 mille, bla samsar": teaching software to read Tunisian Darija](https://dev.to/zied_snoussi/395-mille-bla-samsar-teaching-software-to-read-tunisian-darija-2k9g)**<br/>How DarLeads turns ads in French, Latin letters and Arabic letters into price, place and owner.
+
+Also on [Medium](https://medium.com/@ziedalsnoussi).
 
 ## 📈 GitHub activity
 
