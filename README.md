@@ -5,7 +5,7 @@
 <a href="https://zied-snoussi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-zied--snoussi.vercel.app-3C5ADC?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/zied-snoussi/"><img src="https://img.shields.io/badge/LinkedIn-zied--snoussi-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://orcid.org/0009-0003-3944-5058"><img src="https://img.shields.io/badge/ORCID-0009--0003--3944--5058-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"/></a>
-<a href="mailto:ziedsnoussi.tn@gmail.com"><img src="https://img.shields.io/badge/Email-ziedsnoussi.tn%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:ziedalsnoussi@gmail.com"><img src="https://img.shields.io/badge/Email-ziedalsnoussi%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://twitter.com/ziedalsnoussi"><img src="https://img.shields.io/badge/X-@ziedalsnoussi-000000?style=flat&logo=x&logoColor=white" alt="X"/></a>
 <a href="https://dev.to/zied_snoussi"><img src="https://img.shields.io/badge/DEV-zied__snoussi-0A0A0A?style=flat&logo=devdotto&logoColor=white" alt="DEV"/></a>
 <a href="https://medium.com/@ziedalsnoussi"><img src="https://img.shields.io/badge/Medium-@ziedalsnoussi-12100E?style=flat&logo=medium&logoColor=white" alt="Medium"/></a>
@@ -135,6 +135,6 @@ Also on [Medium](https://medium.com/@ziedalsnoussi).
 
 <div align="center">
 
-**Have a product that needs AI it can rely on?** [Email me](mailto:ziedsnoussi.tn@gmail.com) or [see my portfolio](https://zied-snoussi.vercel.app).
+**Have a product that needs AI it can rely on?** [Email me](mailto:ziedalsnoussi@gmail.com) or [see my portfolio](https://zied-snoussi.vercel.app).
 
 </div>
