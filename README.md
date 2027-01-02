@@ -31,71 +31,88 @@ Full-stack engineer building production SaaS since 2023, now focused on **reliab
 
 <a href="https://www.prompy.tn"><img src="assets/projects/prompy.webp" alt="Prompy home page: Keep this prompt for your next chat" width="100%"/></a>
 
-**[Prompy](https://www.prompy.tn) is a notebook for the AI prompts that actually work.** Save them as tagged notes with `{{variables}}`, share the best ones, and use your library straight from Claude, Cursor or any MCP client.
+**[Prompy](https://www.prompy.tn) is a notebook for the AI prompts, workflows and agent skills that actually work.** Save prompts as tagged notes with `{{variables}}`, share the best ones, and use your library straight from Claude, Cursor or any MCP client.
 
 - 🔌 **MCP server and REST API**: search, open and save prompts without leaving your AI assistant.
 - 💬 **Pip, a RAG assistant**: answers from the docs and your own library, and cites its sources.
 - 👥 **Team workspaces**: owner, editor and viewer roles, enforced by Postgres Row-Level Security.
-- 🧪 **AI in the editor**: draft, review and try prompts on real models.
+- 🧪 **Playground and workflows**: draft prompts with AI, compare them on real models, score them with an AI judge and chain them.
+- ✅ **Evals in CI**: no private-document leak, prompt-injection attacks blocked, recall and citation thresholds.
 
 `Next.js 16` `React 19` `TypeScript` `Supabase` `pgvector` `FastAPI` `MCP`
 
-**[Open the app](https://www.prompy.tn)** · [Documentation](https://prompy-docs.vercel.app) · [API reference](https://www.prompy.tn/api-reference)
+**[Open the app](https://www.prompy.tn)** · [Documentation](https://prompy-docs.vercel.app) · [API reference](https://www.prompy.tn/api-reference) · [Case study](https://zied-snoussi.vercel.app/en/projects/24-0)
 
 ## 🚀 Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://darleads.tn"><img src="assets/projects/darleads.webp" alt="DarLeads preview" width="100%"/></a>
+<a href="https://www.darleads.tn"><img src="assets/projects/darleads.webp" alt="DarLeads preview" width="100%"/></a>
 <h3>DarLeads</h3>
-<p>AI real-estate lead aggregator and CRM for Tunisia. Extracts price, phone and surface from posts in Darija, Arabic or French, then alerts the right agency.</p>
-<p><sub><b>Next.js · Supabase · LLM extraction</b></sub></p>
-<p><a href="https://darleads.tn">Live site</a></p>
+<p>Real-estate leads and CRM for Tunisian agencies. Reads listings in Darija, Arabic or French, extracts price, phone and surface, tells owners from agencies, and alerts the right agency on Telegram.</p>
+<p><sub><b>Next.js · NestJS · FastAPI · Supabase</b></sub></p>
+<p><a href="https://www.darleads.tn">Live site</a> · <a href="https://darleads-docs.vercel.app">User guide</a> · <a href="https://zied-snoussi.vercel.app/en/projects/25-0">Details</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://bi-rh-docs.vercel.app"><img src="assets/projects/hr-insight-hub.webp" alt="Employee Insight Hub preview" width="100%"/></a>
-<h3>Employee Insight Hub</h3>
-<p>HR data platform: seven sources into a dbt warehouse, nine ML models, and a LangGraph assistant that answers HR questions through SQL tools.</p>
+<a href="https://bi-rh-docs.vercel.app"><img src="assets/projects/hr-insight-hub.webp" alt="HR Insight Hub preview" width="100%"/></a>
+<h3>HR Insight Hub</h3>
+<p>HR analytics platform: seven sources into a dbt warehouse, nine ML models, and a LangGraph assistant that answers HR questions through SQL tools.</p>
 <p><sub><b>Python · dbt · Airflow · LangGraph · Next.js</b></sub></p>
-<p><a href="https://bi-rh-docs.vercel.app">Documentation</a></p>
+<p><a href="https://bi-rh-docs.vercel.app">Documentation</a> · <a href="https://zied-snoussi.vercel.app/en/projects/2-0">Details</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/projects/campywin-delivery.webp" alt="CampyWin Delivery preview" width="100%"/>
-<h3>CampyWin Delivery</h3>
-<p>Spring Cloud microservices with Keycloak and a database per service, plus two RAG assistants evaluated with RAGAS.</p>
-<p><sub><b>Spring Boot · Kafka · NestJS · FastAPI</b></sub></p>
-<p>Private repository</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://campywin-demo.vercel.app"><img src="assets/projects/campywin.webp" alt="CampyWin preview" width="100%"/></a>
+<a href="https://zied-snoussi.vercel.app/en/projects/4-0"><img src="assets/projects/campywin.webp" alt="CampyWin preview" width="100%"/></a>
 <h3>CampyWin</h3>
-<p>Outdoor-tourism platform: 53-entity modular monolith, delivered with Jenkins to Kubernetes. Finalist, ESPRIT Bal des Projets 2026.</p>
-<p><sub><b>Spring Boot · Angular · Kafka · Kubernetes</b></sub></p>
-<p><a href="https://campywin-demo.vercel.app">Live demo</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://campywin-mobile.vercel.app"><img src="assets/projects/campywin-mobile.webp" alt="CampyWin Mobile preview" width="100%"/></a>
-<h3>CampyWin Mobile</h3>
-<p>One Flutter app for Android, iOS and web in three languages: bookings, QR tickets, ride sharing, payments and an AI camping assistant.</p>
-<p><sub><b>Flutter · Firebase · Stripe · RAG</b></sub></p>
-<p><a href="https://campywin-mobile.vercel.app">Website</a> · <a href="https://campywin-docs.vercel.app">Help center</a></p>
+<p>Camping in Tunisia, built in five parts: a web platform (53 entities), delivery microservices, AI assistants, price models and a mobile app. 🏅 Finalist, ESPRIT Bal des Projets 2026.</p>
+<p><sub><b>Spring Boot · Angular · Flutter · FastAPI · Kubernetes</b></sub></p>
+<p><a href="https://campywin-mobile.vercel.app/app/">Mobile app</a> · <a href="https://campywin-demo.vercel.app">Web demo</a> · <a href="https://campywin-docs.vercel.app">Help center</a> · <a href="https://zied-snoussi.vercel.app/en/projects/4-0">Details</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://academy-expert-demo.vercel.app"><img src="assets/projects/academy-expert.webp" alt="AcademyExpert preview" width="100%"/></a>
 <h3>AcademyExpert</h3>
-<p>AI learning and recruiting platform with five role dashboards. 🏆 1st place, ESPRIT Bal des Projets.</p>
+<p>AI learning and recruiting platform for bootcamps, with five role dashboards. 🏆 1st place, ESPRIT Bal des Projets.</p>
 <p><sub><b>Angular · Express · MongoDB · Azure OpenAI</b></sub></p>
-<p><a href="https://academy-expert-demo.vercel.app">Live demo</a></p>
+<p><a href="https://academy-expert-demo.vercel.app">Live demo</a> · <a href="https://zied-snoussi.vercel.app/en/projects/5-0">Details</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cliquet-pieces.vercel.app"><img src="assets/projects/cliquet.webp" alt="Cliquet preview" width="100%"/></a>
+<h3>Cliquet</h3>
+<p>Bicycle, motorcycle and scooter parts shop that says if a part fits your vehicle, from the shop's own data and never by guessing. Orders, counter, stock and workshop.</p>
+<p><sub><b>MongoDB · Express · React · Node.js</b></sub></p>
+<p><a href="https://cliquet-pieces.vercel.app">Demo shop</a> · <a href="https://zied-snoussi.vercel.app/en/projects/30-0">Details</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://tapici.vercel.app"><img src="assets/projects/tapici.webp" alt="Tapici preview" width="100%"/></a>
+<h3>Tapici</h3>
+<p>Point of sale that keeps selling without internet and syncs every device later. QR menus at the table, kitchen screen, stock and daily reports.</p>
+<p><sub><b>React · Supabase · IndexedDB · PWA</b></sub></p>
+<p><a href="https://tapici.vercel.app">Live app</a> · <a href="https://zied-snoussi.vercel.app/en/projects/31-0">Details</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dawam-pointage.vercel.app"><img src="assets/projects/dawam.webp" alt="Dawam preview" width="100%"/></a>
+<h3>Dawam</h3>
+<p>Employee attendance by PIN or rotating QR code, even offline. Shifts, leave, corrections that keep the original, and timesheets to sign.</p>
+<p><sub><b>React · Supabase · IndexedDB · PWA</b></sub></p>
+<p><a href="https://dawam-pointage.vercel.app">Live app</a> · <a href="https://zied-snoussi.vercel.app/en/projects/32-0">Details</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://attarine.vercel.app"><img src="assets/projects/attarine.webp" alt="Attarine preview" width="100%"/></a>
+<h3>Attarine</h3>
+<p>Parapharmacy management with an online shop: offline till, stock by batch and expiry date, recalls, suppliers and a routine finder.</p>
+<p><sub><b>React · Supabase · GS1 / Data Matrix · PWA</b></sub></p>
+<p><a href="https://attarine.vercel.app">Live app</a> · <a href="https://zied-snoussi.vercel.app/en/projects/33-0">Details</a></p>
 </td>
 </tr>
 </table>
 
-**Also:** [ReUsedTN](https://re-used-tn.vercel.app), the second-hand tech store I run · [Smart Resale AI](https://smart-resale-ml.vercel.app), five ML models behind FastAPI ([code](https://github.com/zied-snoussi/smart-resale-ml-models)) · [DevPulse](https://github.com/zied-snoussi/DevPulse), a Windows dev companion · [everything else on my portfolio](https://zied-snoussi.vercel.app)
+**Also:** [ReUsedTN](https://re-used-tn.vercel.app), the second-hand tech store I run · [ResaleWise](https://smart-resale-ml.vercel.app), five ML models behind FastAPI ([code](https://github.com/zied-snoussi/smart-resale-ml-models)) · [Zied UI](https://zied-snoussi.github.io/zied-ui/), the component system of my portfolio ([code](https://github.com/zied-snoussi/zied-ui)) · [DevPulse](https://github.com/zied-snoussi/DevPulse), a Windows dev companion · [all 21 projects on my portfolio](https://zied-snoussi.vercel.app/en#projects)
 
 ## ✍️ Articles
 
